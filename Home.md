@@ -1,4 +1,4 @@
-#Welcome to the hello-world wiki!
+#Welcome to the Sve wiki!
 
 Har kan jag skriva allt some behovs for veckan som kommer. Vi kan lagga in lankar till sidor, och skriva in svar kanske ocksa. 
 [Har ar en lank](msn.com)
