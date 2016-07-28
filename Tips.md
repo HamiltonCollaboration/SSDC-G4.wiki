@@ -1,3 +1,3 @@
 Skriv ett tips till andra har
 
-![Jag kan inte tanka](https://github.com/karolinahamilton/SveKlass4/blob/master/foton/cannot%20brain.jpg)
+![Vi kan inta alltid ha kul](https://s-media-cache-ak0.pinimg.com/236x/ef/d0/14/efd01425aea9ee26b1e9d485742da53d.jpg)
