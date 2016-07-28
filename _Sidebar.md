@@ -1,5 +1,5 @@
 1. 10 september
-2. 17 september
+2. [17 september](URL_to_Lektion2)
 3. 24 september
 4.  1 oktober
 5.  8 oktober
