@@ -5,4 +5,4 @@
 5.  8 oktober
 6.  15 oktober
 
-Elevernas egna tips
+[Vara tips](https://github.com/karolinahamilton/SveKlass4/wiki/Tips)
