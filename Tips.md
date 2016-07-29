@@ -25,6 +25,7 @@ https://glosor.eu/ovning/svenska-oregelbundna-verb.429817.html.
 
 http://www.ordklasser.se/verbets-former.php
 
+http://webbtv.sofiadistans.nu/Dokument/Svenska/Rattstavning.pdf
 
 https://www.google.com/search?client=safari&hl=en-us&q=svenska+grammatik+%C3%B6vningar+f%C3%B6r+barn&sa=X&ved=0ahUKEwjw7dahiY_OAhXBVD4KHZhqDjMQ1QIIOigG&biw=320&bih=529
 
