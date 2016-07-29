@@ -27,10 +27,14 @@ http://www.ordklasser.se/verbets-former.php
 
 http://webbtv.sofiadistans.nu/Dokument/Svenska/Rattstavning.pdf
 
+http://www.elevspel.se/amnen/svenska/rattstavning.html
+
+http://www.kjellstaffans.fi/material/e-eller-a-ak-4-6/
+http://www.kjellstaffans.fi/material/o-eller-a-ak-4-6/
+
+http://www.nissepedia.com/index.php/Stavningsregler
+
 https://www.google.com/search?client=safari&hl=en-us&q=svenska+grammatik+%C3%B6vningar+f%C3%B6r+barn&sa=X&ved=0ahUKEwjw7dahiY_OAhXBVD4KHZhqDjMQ1QIIOigG&biw=320&bih=529
 
 
 http://www.vanligaord.se
-
-
-Karolina Hamilton
