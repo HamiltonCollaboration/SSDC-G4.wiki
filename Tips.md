@@ -35,6 +35,6 @@ http://www.kjellstaffans.fi/material/o-eller-a-ak-4-6/
 http://www.nissepedia.com/index.php/Stavningsregler
 
 https://www.google.com/search?client=safari&hl=en-us&q=svenska+grammatik+%C3%B6vningar+f%C3%B6r+barn&sa=X&ved=0ahUKEwjw7dahiY_OAhXBVD4KHZhqDjMQ1QIIOigG&biw=320&bih=529
-
+ Historia https://www.informationsverige.se/Svenska/Samhalle/Samhallsorientering/Sidor/Sveriges-historia---från-istid-till-modern-tid.aspx
 
 http://www.vanligaord.se
