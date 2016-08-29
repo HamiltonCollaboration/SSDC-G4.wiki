@@ -2,11 +2,11 @@
 
 Valkommen till Svenska skolan for barn och grupp 4! Forst maste vi ju komma pa ett roligare namn an att kalla oss grupp 4. Vad tycker du vi ska heta?
 
--Upprop
--Vi samlas i klassen
--Information fran lararen
--Vi lar kanna varandra
--Fika
+* Upprop
+* Vi samlas i klassen
+* Information fran lararen
+* Vi lar kanna varandra
+* Fika
 
 
 Laxa till nasta gang
