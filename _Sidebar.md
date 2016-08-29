@@ -4,17 +4,17 @@
 
 [24 september](Lektion3)
 
-   1 oktober Temadag
+[1 oktober] (Lektion4) + Temadag
 
-[ 8 oktober](Lektion4)
+[ 8 oktober](Lektion5)
 
-[15 oktober](Lektion5)
+[15 oktober](Lektion6)
 
-[22 oktober](Lektion6) 
+[22 oktober](Lektion7) 
 
-[29 oktober](Lektion7)
+[29 oktober](Lektion8)
 
-[ 5 november](Lektion8)
+ 5 november Lovdag
 
 [12 november](Lektion9)
 
