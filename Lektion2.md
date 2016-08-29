@@ -1,7 +1,7 @@
 #17 September
 
-Beskriv i ord ovning (vad har du i handen)
-Vi borjar med Pojken och Tigern.
+* Adjektiv - Beskriv i ord ovning (vad har du i handen)
+* Vi borjar med Pojken och Tigern.
 
 
 Läsning:
