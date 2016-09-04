@@ -1,6 +1,7 @@
 #Välkommen till Grupp Fyras sida!
 
-Har kan jag skriva allt some behovs for veckan som kommer. Vi kan lagga in lankar till sidor, och skriva in svar kanske ocksa. 
+Här kan jag skriva allt som behövs för veckan som kommer. 
+
 [Svenska Skolan För Barn i DC](http://svenskaskolanwashingtondc.org/)
 
 
