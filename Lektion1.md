@@ -6,7 +6,7 @@ Valkommen till Svenska skolan for barn och grupp 4! Forst maste vi ju komma pa e
 * Vi samlas i klassen
 * Information fran lararen
 * Vi lar kanna varandra
-* Fika
+
 
 
 Laxa till nasta gang
