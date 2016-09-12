@@ -1,19 +1,22 @@
-#10 September
+# 10 September: Lektion 1
 
-Valkommen till Svenska skolan for barn och grupp 4! Forst maste vi ju komma pa ett roligare namn an att kalla oss grupp 4. Vad tycker du vi ska heta?
+Välkommen till Svenska skolan för barn och grupp 4! Först måste vi ju komma på ett roligare namn än att kalla oss grupp 4. Vad tycker du vi ska heta?
 
 * Upprop
 * Vi samlas i klassen
-* Information fran lararen
-* Vi lar kanna varandra
+* Information från läraren
+* Vi lär kanna varandra
+* Fika
+* Bibliotek
+* Georgrafi och Boken
 
 
 
-Laxa till nasta gang
-Las kapitel 1. Svara pa fragorna.
+**Läxa till nästa gång:** Läs kapitel 1. Svara på frågorna.
 
+![Veckobrev image](http://www.docurated.com/wp-content/uploads/2015/01/Emails.jpg)
 
-Veckobrev:
+## Veckobrev:
 
 Hej Alla,
 
